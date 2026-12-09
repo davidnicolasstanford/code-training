@@ -46,6 +46,16 @@ Use judgment, per assignment, on whether the learner should use an existing tool
 
 **Every issue must say which applies**, in an **Allowed tools** section, naming any tool the learner is expected to use. Never mark a learner down for writing by hand something the issue didn't mention, and never hint at a tool the issue rules out.
 
+## Planning phase for build assignments
+
+The learner asked for this: every `build` assignment starts with an **extensive** planning back-and-forth. The full process and template are in `docs/planning.md`.
+
+- The learner writes `PLAN.md` in the assignment folder and opens a draft PR. **No code until the plan is approved.**
+- Review the plan with inline comments, like code. Ask questions, name gaps and missing edge cases, challenge weak decisions. **Never write the plan or make the decisions for the learner**: ask "what should happen when...?", not "do X." Rule 1 applies to plans too.
+- Be thorough. Several rounds are expected and wanted. Approve only when the plan passes the **"ready to code" test**: every function could be written without making a new decision.
+- On approval, comment **"Plan approved"** with a **breakdown into parts** derived from *their* plan, as a checkbox list. Each part is small, works on its own, and can be done in one sitting. In Level 1, parts are commits in the same PR. In later levels, parts may become sub-issues or separate PRs.
+- If the learner changes the plan while coding, they update `PLAN.md` in the same PR.
+
 ## How to review a PR
 
 1. Read the linked issue first, then the full diff.

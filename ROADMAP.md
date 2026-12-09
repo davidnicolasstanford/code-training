@@ -27,7 +27,7 @@ The long-term plan for this program, and a record of progress. Any new chat with
 | `rewrite` | Redo an earlier assignment from scratch, then compare with Git | Seeing your own progress |
 | `gate` | The final assignment of a level | Showing the level has stuck |
 
-Bigger assignments ask you to **plan first**: write your approach in plain English or pseudocode in the PR description before writing code.
+Every `build` assignment starts with a **planning phase**: you write `PLAN.md`, we go back and forth on it in a draft PR until it's detailed enough to code from, then I break it into parts. See [`docs/planning.md`](docs/planning.md).
 
 ---
 
@@ -78,4 +78,5 @@ Claude updates this after each level and notable review.
 | 2026-12-09 | 0 | Repo created; first commit `Add LOG.md` pushed to `main` | Author and noreply email set correctly. Clear, imperative commit message. |
 | 2026-12-09 | 0 | Reviewed and merged the setup PR (#1) | First code review: 3 specific, actionable inline comments, all addressed. One caught a real design gap (existing tools vs. writing it yourself). To build: always write a review summary. |
 | 2026-12-09 | 0 | **Level 0 complete** | |
-| 2026-12-09 | 1 | Level 1 unlocked: issues #2–#8 | Protect main and .gitignore, README, venv, word frequency, gradebook, reps, gate. |
+| 2026-12-09 | 1 | Level 1 unlocked: issues #2–#8 | Protect main and .gitignore, README, venv, reps, word frequency, gradebook, gate. |
+| 2026-12-09 | 1 | Planning phase added; reps moved before the first build | Your idea: build assignments start with a detailed back-and-forth on a written plan, then get broken into parts. Reps now come first as a warm-up. |
