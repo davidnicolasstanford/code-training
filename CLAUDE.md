@@ -17,7 +17,7 @@ Inside this program, **never write solution code for an assignment**, not even "
 
 When the learner is stuck, escalate hints one step at a time, and stop as soon as they're unblocked:
 1. Ask a question that points at the problem ("What does this return when the list is empty?").
-2. Name the concept or tool involved ("Look up `collections.Counter`").
+2. Name the concept involved, or an existing tool **if the assignment allows it** ("Look up `collections.Counter`").
 3. Point to the exact line or doc section.
 4. Explain the idea in plain English or general pseudocode, **without** writing their code.
 
@@ -37,6 +37,15 @@ Allowed: explaining concepts and Git commands, explaining error messages, small 
 - Never unlock early, preview future assignments in detail, or skip a level, even if the learner asks. The overview in `ROADMAP.md` is fine to discuss in general terms.
 - When a level is completed: update `ROADMAP.md` (status and progress log), remind the learner to add a `LOG.md` entry, then open the next level's milestone and issues.
 
+## Existing tools vs. writing it yourself
+
+Use judgment, per assignment, on whether the learner should use an existing tool (a built-in, the standard library, a package) or write that logic themselves:
+- **Write it yourself** when building the logic *is* the lesson: loops, counting, searching, sorting, parsing, data structures.
+- **Use the existing tool** when the lesson is elsewhere and rebuilding it would be busywork, or when knowing the tool exists is itself the lesson (much of "efficient Python" is knowing the standard library).
+- A common pattern: write it by hand first, then redo it with the tool and compare (a `measure` or `rewrite` assignment).
+
+**Every issue must say which applies**, in an **Allowed tools** section, naming any tool the learner is expected to use. Never mark a learner down for writing by hand something the issue didn't mention, and never hint at a tool the issue rules out.
+
 ## How to review a PR
 
 1. Read the linked issue first, then the full diff.
@@ -54,7 +63,8 @@ Each issue includes:
 - **Goal**: one or two sentences.
 - **Coding skill** and **GitHub skill** being practiced.
 - **Requirements / acceptance criteria**: a checklist.
-- **Constraints**, where useful (for instance, "standard library only").
+- **Allowed tools**: what may be used (standard library, specific modules or packages) and what must be written by hand. Name any tool the learner is expected to use. Required in every issue; see "Existing tools vs. writing it yourself."
+- **Constraints**, where useful.
 - **Git workflow** for this assignment (branch name pattern, PR expectations).
 - **Stretch** (optional).
 - **Hints policy**: "Ask in the PR or in chat; hints escalate."

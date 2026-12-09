@@ -32,7 +32,7 @@ Expectations grow with each level. Something that's ðŸŸ¡ in Level 1 might be ðŸ”
 *Does it avoid wasted work?*
 
 - Uses the right data structure, for example a `set` or `dict` for lookups instead of searching a list.
-- Uses the standard library where it already solves the problem (`collections`, `itertools`, `pathlib`, etc.).
+- Uses the standard library where it already solves the problem (`collections`, `itertools`, `pathlib`, etc.), **when the issue's Allowed tools section permits it**. Some assignments ask you to write the logic yourself on purpose.
 - Doesn't repeat the same work in a loop.
 - You can state roughly how it scales as the input grows (introduced properly in Level 3).
 
