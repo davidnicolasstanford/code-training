@@ -1,0 +1,79 @@
+# Roadmap
+
+The long-term plan for this program, and a record of progress. Any new chat with Claude should read this file first (`CLAUDE.md` says so).
+
+**Current level: 0 → finishing (merge the setup PR to unlock Level 1)**
+
+---
+
+## How it works
+
+- Every level teaches **a coding skill and a GitHub skill together**.
+- Assignments are **GitHub Issues**, grouped into one **milestone** per level.
+- For each assignment you create a branch, write the code, open a **pull request**, get a review from Claude, fix what's requested, and merge.
+- Every PR is scored against [`docs/rubric.md`](docs/rubric.md).
+- **Levels are locked.** The next level's assignments appear only after every assignment in the current level, including its **gate**, is merged and meets the rubric.
+- Claude reviews and gives hints but **never writes your solutions.**
+- After each level, add an entry to `LOG.md`.
+
+### Assignment types
+
+| Type | What it is | Why |
+|---|---|---|
+| `build` | Write a program to a spec | The core skill |
+| `review` | Claude opens a PR with working but flawed code; you review it on GitHub | Reading and judging code you didn't write |
+| `measure` | Time competing solutions with `timeit` and explain the results | Making "efficient" measurable instead of a feeling |
+| `reps` | Small problems done quickly and repeatedly | Fluency and speed |
+| `rewrite` | Redo an earlier assignment from scratch, then compare with Git | Seeing your own progress |
+| `gate` | The final assignment of a level | Showing the level has stuck |
+
+Bigger assignments ask you to **plan first**: write your approach in plain English or pseudocode in the PR description before writing code.
+
+---
+
+## Levels
+
+Later levels are described only in outline. Their details are written when they unlock.
+
+### Level 0: Setup ✅ *(almost)*
+- **Coding:** none.
+- **GitHub:** account, two-factor authentication, email privacy, Git/Python/VS Code/GitHub CLI installed, Git configured, repo created, first clone, commit and push.
+- **Finish line:** review and merge Claude's setup PR (your first PR).
+
+### Level 1: Foundations
+- **Coding:** common small programs (text processing, file input, simple command-line tools), readable names, small functions, Python's standard library.
+- **GitHub:** branches, PRs, responding to review, branch protection, `.gitignore`, writing your own README, Python virtual environments, draft PRs.
+
+### Level 2: Structure
+- **Coding:** splitting programs into functions and modules, a small multi-feature app that saves data to a file, refactoring.
+- **GitHub:** writing your own issues, linking PRs to issues, an automatic code formatter and linter, cleaner commit history.
+
+### Level 3: Correctness and efficiency
+- **Coding:** testing with `pytest`, edge cases, Big-O thinking, measuring performance, picking the right data structure.
+- **GitHub:** GitHub Actions running tests on every PR, required status checks.
+
+### Level 4: Real-world friction
+- **Coding:** changing requirements on old code, working in code you wrote weeks ago, a `rewrite` of a Level 1 assignment.
+- **GitHub:** merge conflicts (created on purpose), rebasing, reverting a bad change, finding the commit that introduced a bug, shared branches.
+
+### Level 5: Project
+- **Coding:** a multi-week project of your choice, designed and planned by you.
+- **GitHub:** milestones, a project board, releases and tags, a README someone else can follow.
+
+### Level 6: Other people's code (and a second language)
+- **Coding:** reading and changing an unfamiliar codebase; porting an earlier project to a second language (likely JavaScript/TypeScript or Java/C).
+- **GitHub:** forks, contributing upstream, possibly a small open-source contribution.
+
+### Beyond: Portfolio
+A portfolio-ready project built with everything above.
+
+---
+
+## Progress log
+
+Claude updates this after each level and notable review.
+
+| Date | Level | Event | Notes |
+|---|---|---|---|
+| 2026-12-09 | 0 | Repo created; first commit `Add LOG.md` pushed to `main` | Author and noreply email set correctly. Clear, imperative commit message. |
+| | 0 | Setup PR opened by Claude | Merge it to finish Level 0. |
