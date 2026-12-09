@@ -2,7 +2,7 @@
 
 The long-term plan for this program, and a record of progress. Any new chat with Claude should read this file first (`CLAUDE.md` says so).
 
-**Current level: 0 → finishing (merge the setup PR to unlock Level 1)**
+**Current level: 1 (Foundations).** Assignments: [Level 1 milestone](https://github.com/davidnicolasstanford/code-training/milestone/1)
 
 ---
 
@@ -35,12 +35,12 @@ Bigger assignments ask you to **plan first**: write your approach in plain Engli
 
 Later levels are described only in outline. Their details are written when they unlock.
 
-### Level 0: Setup ✅ *(almost)*
+### Level 0: Setup ✅
 - **Coding:** none.
 - **GitHub:** account, two-factor authentication, email privacy, Git/Python/VS Code/GitHub CLI installed, Git configured, repo created, first clone, commit and push.
 - **Finish line:** review and merge Claude's setup PR (your first PR).
 
-### Level 1: Foundations
+### Level 1: Foundations ⏳ *(current)*
 - **Coding:** common small programs (text processing, file input, simple command-line tools), readable names, small functions, Python's standard library.
 - **GitHub:** branches, PRs, responding to review, branch protection, `.gitignore`, writing your own README, Python virtual environments, draft PRs.
 
@@ -76,4 +76,6 @@ Claude updates this after each level and notable review.
 | Date | Level | Event | Notes |
 |---|---|---|---|
 | 2026-12-09 | 0 | Repo created; first commit `Add LOG.md` pushed to `main` | Author and noreply email set correctly. Clear, imperative commit message. |
-| | 0 | Setup PR opened by Claude | Merge it to finish Level 0. |
+| 2026-12-09 | 0 | Reviewed and merged the setup PR (#1) | First code review: 3 specific, actionable inline comments, all addressed. One caught a real design gap (existing tools vs. writing it yourself). To build: always write a review summary. |
+| 2026-12-09 | 0 | **Level 0 complete** | |
+| 2026-12-09 | 1 | Level 1 unlocked: issues #2–#8 | Protect main and .gitignore, README, venv, word frequency, gradebook, reps, gate. |
