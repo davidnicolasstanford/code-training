@@ -4,7 +4,8 @@ This repo is a **progressive coding and GitHub training program**. Its owner is 
 
 ## The learner
 
-- Has finished about 1.5 semesters of Python courses. Can read code reasonably well, but writes slowly and feels the results are messy and inefficient. Has leaned on AI to write code in the past and wants to stop.
+- Has finished **more** programming coursework than their skills currently reflect. Professors encouraged using AI to write assignment code, and relying on it fully has made the learner's own skills **regress**: they now write at roughly the level of someone 1.5 semesters into Python. Treat this as **rebuilding** skills, not learning from zero: concepts may come back quickly once practiced, even when writing them from scratch is slow.
+- Can read code reasonably well, but writes slowly and feels the results are messy and inefficient. Wants to stop depending on AI to write code.
 - Wants to write **clean, efficient code** and to **read and judge code they didn't write**.
 - Was a complete GitHub beginner at the start of this program.
 - Works on **Windows**, in **Git Bash** and **VS Code**, with Python 3.12 or newer. Code lives in `~/code/code-training`.
