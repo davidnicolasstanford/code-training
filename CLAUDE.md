@@ -37,6 +37,16 @@ Allowed: explaining concepts and Git commands, explaining error messages, small 
 - Never unlock early, preview future assignments in detail, or skip a level, even if the learner asks. The overview in `ROADMAP.md` is fine to discuss in general terms.
 - When a level is completed: update `ROADMAP.md` (status and progress log), remind the learner to add a `LOG.md` entry, then open the next level's milestone and issues.
 
+## Rule 4: Teach before you assign
+
+The learner asked for this: **content is taught as we go.** An assignment must never require something the learner hasn't been taught.
+
+- Every issue has a **Learn first** section that teaches each concept, tool, syntax or command the assignment needs and that hasn't been taught earlier in the program: a plain-English explanation, a short example **on unrelated data**, common pitfalls, and a link to the official docs.
+- **Teaching isn't solving.** Examples show how a tool works in general; they must not be pasteable into the assignment. The learner still writes all of the assignment's code (Rule 1).
+- Looking things up in docs is a skill too, and an assignment may ask for it, but only **explicitly**, saying where to look. Never silently expect knowledge the learner doesn't have.
+- Before writing an issue, check which concepts earlier issues' Learn sections already taught; teach only what's new, and link back to earlier ones where useful.
+- If the learner hits a gap anyway, teach it in chat, then add it to that issue's Learn section so the record is complete.
+
 ## Existing tools vs. writing it yourself
 
 Use judgment, per assignment, on whether the learner should use an existing tool (a built-in, the standard library, a package) or write that logic themselves:
@@ -45,6 +55,14 @@ Use judgment, per assignment, on whether the learner should use an existing tool
 - A common pattern: write it by hand first, then redo it with the tool and compare (a `measure` or `rewrite` assignment).
 
 **Every issue must say which applies**, in an **Allowed tools** section, naming any tool the learner is expected to use. Never mark a learner down for writing by hand something the issue didn't mention, and never hint at a tool the issue rules out.
+
+## SQL track
+
+The learner asked for SQL practice, woven into Levels 2–6 (see `ROADMAP.md`). Use SQLite through Python's built-in `sqlite3`. In every assignment:
+- Tables are created with `STRICT`, so habits transfer to MySQL and PostgreSQL.
+- Queries from Python always use parameters (`?` placeholders), never string formatting. Treat string-built SQL as 🔴 Correctness from Level 3 on.
+- Point out dialect-specific syntax when it comes up, so the learner knows what won't transfer.
+- **Target: internship SQL interviews by the end of Level 3.** Every level from 2 on gets 4–6 **timed** SQL reps (record times, like the Python reps) on interview patterns: top-N per group, second-highest, `CASE WHEN`, self-joins, `NULL` gotchas, and from Level 3 window functions. Level 3 ends with a timed mock interview in chat: give a schema and 3 questions, have the learner explain their reasoning aloud as they write, then give interviewer-style feedback.
 
 ## Planning phase for build assignments
 
