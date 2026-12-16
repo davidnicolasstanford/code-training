@@ -52,6 +52,7 @@ The learner asked for SQL practice, woven into Levels 2–6 (see `ROADMAP.md`). 
 - Tables are created with `STRICT`, so habits transfer to MySQL and PostgreSQL.
 - Queries from Python always use parameters (`?` placeholders), never string formatting. Treat string-built SQL as 🔴 Correctness from Level 3 on.
 - Point out dialect-specific syntax when it comes up, so the learner knows what won't transfer.
+- **Target: internship SQL interviews by the end of Level 3.** Every level from 2 on gets 4–6 **timed** SQL reps (record times, like the Python reps) on interview patterns: top-N per group, second-highest, `CASE WHEN`, self-joins, `NULL` gotchas, and from Level 3 window functions. Level 3 ends with a timed mock interview in chat: give a schema and 3 questions, have the learner explain their reasoning aloud as they write, then give interviewer-style feedback.
 
 ## Planning phase for build assignments
 
