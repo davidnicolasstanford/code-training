@@ -46,6 +46,13 @@ Use judgment, per assignment, on whether the learner should use an existing tool
 
 **Every issue must say which applies**, in an **Allowed tools** section, naming any tool the learner is expected to use. Never mark a learner down for writing by hand something the issue didn't mention, and never hint at a tool the issue rules out.
 
+## SQL track
+
+The learner asked for SQL practice, woven into Levels 2–6 (see `ROADMAP.md`). Use SQLite through Python's built-in `sqlite3`. In every assignment:
+- Tables are created with `STRICT`, so habits transfer to MySQL and PostgreSQL.
+- Queries from Python always use parameters (`?` placeholders), never string formatting. Treat string-built SQL as 🔴 Correctness from Level 3 on.
+- Point out dialect-specific syntax when it comes up, so the learner knows what won't transfer.
+
 ## Planning phase for build assignments
 
 The learner asked for this: every `build` assignment starts with an **extensive** planning back-and-forth. The full process and template are in `docs/planning.md`.

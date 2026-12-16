@@ -35,6 +35,8 @@ Every `build` assignment starts with a **planning phase**: you write `PLAN.md`, 
 
 Later levels are described only in outline. Their details are written when they unlock.
 
+**SQL** runs alongside Levels 2–6, using SQLite (built into Python as `sqlite3`, so nothing to install). About 90% of it transfers directly to MySQL, PostgreSQL and others. Tables are created in `STRICT` mode so SQLite enforces types like those databases do.
+
 ### Level 0: Setup ✅
 - **Coding:** none.
 - **GitHub:** account, two-factor authentication, email privacy, Git/Python/VS Code/GitHub CLI installed, Git configured, repo created, first clone, commit and push.
@@ -47,22 +49,27 @@ Later levels are described only in outline. Their details are written when they 
 ### Level 2: Structure
 - **Coding:** splitting programs into functions and modules, a small multi-feature app that saves data to a file, refactoring.
 - **GitHub:** writing your own issues, linking PRs to issues, an automatic code formatter and linter, cleaner commit history.
+- **SQL:** basics as `reps` on a provided sample database (`SELECT`, `WHERE`, `ORDER BY`, `GROUP BY`, `JOIN`); a `rewrite` moving the Level 1 gradebook from CSV into SQLite.
 
 ### Level 3: Correctness and efficiency
 - **Coding:** testing with `pytest`, edge cases, Big-O thinking, measuring performance, picking the right data structure.
 - **GitHub:** GitHub Actions running tests on every PR, required status checks.
+- **SQL:** using SQL from Python safely (parameterized queries, SQL injection), testing queries, and a `measure` assignment on indexes, `EXPLAIN QUERY PLAN`, and SQL aggregation vs. Python loops.
 
 ### Level 4: Real-world friction
 - **Coding:** changing requirements on old code, working in code you wrote weeks ago, a `rewrite` of a Level 1 assignment.
 - **GitHub:** merge conflicts (created on purpose), rebasing, reverting a bad change, finding the commit that introduced a bug, shared branches.
+- **SQL:** changing a database's structure after data exists (migrations); a `review` of flawed SQL.
 
 ### Level 5: Project
 - **Coding:** a multi-week project of your choice, designed and planned by you.
 - **GitHub:** milestones, a project board, releases and tags, a README someone else can follow.
+- **SQL:** the project will likely use a database, with the schema designed by you as part of the plan.
 
 ### Level 6: Other people's code (and a second language)
 - **Coding:** reading and changing an unfamiliar codebase; porting an earlier project to a second language (likely JavaScript/TypeScript or Java/C).
 - **GitHub:** forks, contributing upstream, possibly a small open-source contribution.
+- **SQL (optional):** port a SQLite project to PostgreSQL, the most common database in new projects.
 
 ### Beyond: Portfolio
 A portfolio-ready project built with everything above.
@@ -80,3 +87,4 @@ Claude updates this after each level and notable review.
 | 2026-12-09 | 0 | **Level 0 complete** | |
 | 2026-12-09 | 1 | Level 1 unlocked: issues #2–#8 | Protect main and .gitignore, README, venv, reps, word frequency, gradebook, gate. |
 | 2026-12-09 | 1 | Planning phase added; reps moved before the first build | Your idea: build assignments start with a detailed back-and-forth on a written plan, then get broken into parts. Reps now come first as a warm-up. |
+| 2026-12-16 | 1 | SQL added to the roadmap for Levels 2–6 | At your request. SQLite in `STRICT` mode, woven into existing levels rather than a separate project. Level 1 unchanged. |
