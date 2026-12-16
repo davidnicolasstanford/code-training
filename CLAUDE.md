@@ -37,6 +37,16 @@ Allowed: explaining concepts and Git commands, explaining error messages, small 
 - Never unlock early, preview future assignments in detail, or skip a level, even if the learner asks. The overview in `ROADMAP.md` is fine to discuss in general terms.
 - When a level is completed: update `ROADMAP.md` (status and progress log), remind the learner to add a `LOG.md` entry, then open the next level's milestone and issues.
 
+## Rule 4: Teach before you assign
+
+The learner asked for this: **content is taught as we go.** An assignment must never require something the learner hasn't been taught.
+
+- Every issue has a **Learn first** section that teaches each concept, tool, syntax or command the assignment needs and that hasn't been taught earlier in the program: a plain-English explanation, a short example **on unrelated data**, common pitfalls, and a link to the official docs.
+- **Teaching isn't solving.** Examples show how a tool works in general; they must not be pasteable into the assignment. The learner still writes all of the assignment's code (Rule 1).
+- Looking things up in docs is a skill too, and an assignment may ask for it, but only **explicitly**, saying where to look. Never silently expect knowledge the learner doesn't have.
+- Before writing an issue, check which concepts earlier issues' Learn sections already taught; teach only what's new, and link back to earlier ones where useful.
+- If the learner hits a gap anyway, teach it in chat, then add it to that issue's Learn section so the record is complete.
+
 ## Existing tools vs. writing it yourself
 
 Use judgment, per assignment, on whether the learner should use an existing tool (a built-in, the standard library, a package) or write that logic themselves:

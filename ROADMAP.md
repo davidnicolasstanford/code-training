@@ -14,6 +14,7 @@ The long-term plan for this program, and a record of progress. Any new chat with
 - Every PR is scored against [`docs/rubric.md`](docs/rubric.md).
 - **Levels are locked.** The next level's assignments appear only after every assignment in the current level, including its **gate**, is merged and meets the rubric.
 - Claude reviews and gives hints but **never writes your solutions.**
+- **Everything is taught as you go.** Each assignment's **Learn first** section explains every new concept it needs, with examples on unrelated data, before asking you to use it.
 - After each level, add an entry to `LOG.md`.
 
 ### Assignment types
@@ -91,3 +92,4 @@ Claude updates this after each level and notable review.
 | 2026-12-09 | 1 | Planning phase added; reps moved before the first build | Your idea: build assignments start with a detailed back-and-forth on a written plan, then get broken into parts. Reps now come first as a warm-up. |
 | 2026-12-16 | 1 | SQL added to the roadmap for Levels 2–6 | At your request. SQLite in `STRICT` mode, woven into existing levels rather than a separate project. Level 1 unchanged. |
 | 2026-12-16 | 1 | SQL internship interview prep added | Timed SQL reps every level from 2 on, window function basics and a mock interview in Level 3. |
+| 2026-12-16 | 1 | Teach-first rule added | Your request: every assignment teaches the new concepts it needs before asking for them. Open Level 1 issues updated with Learn first sections. |
